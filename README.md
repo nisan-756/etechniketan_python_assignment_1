@@ -24,24 +24,24 @@ Each question has been solved in a **separate Python (.py) file** for better org
 
 ```
 Python-Assignment-1/
-│── Q1_Python_Keywords.py
-│── Q2_Variable_Type.py
-│── Q3_Tuple_Elements.py
-│── Q4_String_to_Integer.py
-│── Q5_Float_to_Integer.py
-│── Q6_String_Join_Length.py
-│── Q7_Boolean_Type.py
-│── Q8_Tuple_Length.py
-│── Q9_String_Concatenation.py
-│── Q10_Student_Percentage.py
-│── Q11_List_Operations.py
-│── Q12_Boolean_Operators.py
+│── Assignment-1.1.py
+│── Assignment-1.2.py
+│── Assignment-1.3.py
+│── Assignment-1.4.py
+│── Assignment-1.5.py
+│── Assignment-1.6.py
+│── Assignment-1.7.py
+│── Assignment-1.8.py
+│── Assignment-1.9.py
+│── Assignment-1.10.py
+│── Assignment-1.11.py
+│── Assignment-1.12.py
 └── README.md
 ```
 
 ## Technologies Used
 
-- Python 3.x
+- Python 3.13
 - Visual Studio Code
 
 ## Learning Outcomes

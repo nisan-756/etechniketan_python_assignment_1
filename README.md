@@ -24,15 +24,15 @@ Each question has been solved in a **separate Python (.py) file** for better org
 
 ```
 Python-Assignment-1/
-│── Assignment-1.1.py
-│── Assignment-1.2.py
-│── Assignment-1.3.py
-│── Assignment-1.4.py
-│── Assignment-1.5.py
-│── Assignment-1.6.py
-│── Assignment-1.7.py
-│── Assignment-1.8.py
-│── Assignment-1.9.py
+│── Assignment-1.01.py
+│── Assignment-1.02.py
+│── Assignment-1.03.py
+│── Assignment-1.04.py
+│── Assignment-1.05.py
+│── Assignment-1.06.py
+│── Assignment-1.07.py
+│── Assignment-1.08.py
+│── Assignment-1.09.py
 │── Assignment-1.10.py
 │── Assignment-1.11.py
 │── Assignment-1.12.py
